@@ -20,7 +20,7 @@
   "author": "Eugene",
   "license": "Apache-2.0",
   "dependencies": {
-    "jest-cucumber": "^3.0.2"
+    "jest-cucumber": "^4.5.0"
   },
   "devDependencies": {
     "typescript": "^4.8.2",
